@@ -7,6 +7,10 @@ Welcome to the betabit-workshop wiki!
 
 ## Header 2
 
+- item 1
+- item 2
+- item 3
+
 ### Header 3
 
 
